@@ -1,0 +1,8 @@
+{
+  "name": "دبليو موتورز | لايكان وفينير",
+  "description": "اكتشف لايكان هايبر سبورت وفينير سوبر سبورت وجرّب مقارنة بصرية بينهما.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

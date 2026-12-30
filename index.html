@@ -1,19 +1,379 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08090a"><meta name="description" content="اكتشف لايكان هايبر سبورت وفينير سوبر سبورت وجرّب مقارنة بصرية بينهما."><title>دبليو موتورز | لايكان وفينير</title><link rel="preload" href="l14.webp" as="image"><link rel="stylesheet" href="./style.css"><script src="./gsap.min.js" defer></script><script src="./app.js" defer></script><link rel="stylesheet" href="experience.css"><script defer src="experience.js"></script></head><body>
-<main>
-<section class="hero" id="start">
-<nav><a href="#start"><img src="w.png" width="51" alt="دبليو موتورز"></a><a href="#test">التسارع</a><a href="#design">التصميم</a><a href="#vs">المقارنة</a><a class="contact" href="https://www.wmotors.ae/contact-us/">تواصل مع المصنع</a></nav>
-<div class="lightbox"><i></i><i></i><i></i><i></i></div><div class="stage"><div class="floor"></div><div class="centered"><img id="vehicle" fetchpriority="high" src="l14.webp" alt="لايكان هايبر سبورت"></div><div class="speedlines"></div></div>
-<div class="display"><h1 lang="en">LYKAN</h1><p>لايكان هايبر سبورت</p></div>
-<div id="hotspots"></div><dialog id="zoom" aria-labelledby="featureName"><button id="dismiss" aria-label="إغلاق">×</button><img src="l9.webp" alt=""><div><h3 id="featureName"></h3><p></p></div></dialog><div class="choose" dir="ltr"><button aria-pressed="true"><img src="l9.webp" alt="">Lykan</button><button aria-pressed="false"><img src="f3.webp" alt="">Fenyr</button></div>
-<div class="info"><div class="figures"><span><b>780</b>حصان</span><span><b>960</b>نيوتن متر</span><span><b>395</b>كم/ساعة</span></div><a class="go" href="#test"><i></i>جرّب التسارع</a></div>
-</section>
-<section id="test"><video id="ontrack" class="full" playsinline muted preload="metadata" poster="l5.webp"></video><img class="full road" loading="lazy" src="l5.webp" alt=""><div class="shade full"></div>
-<div class="testgrid"><div class="lead"><h2>من الصفر<br>إلى المئة.</h2><p id="accel"></p><button class="go" id="run">ابدأ التجربة</button><small>محاكاة بصرية مبنيّة على زمن المصنع</small></div>
-<div class="gauge" dir="ltr"><svg viewBox="0 0 240 240" fill="none" stroke-width="2"><circle cx="120" cy="120" r="111" pathLength="120" stroke="#ffffff80" stroke-dasharray=".4 1.6"/><path d="M42 190 A105 105 0 1 1 198 190" stroke="#ffffff40" pathLength="100"/><path id="line" d="M42 190 A105 105 0 1 1 198 190" stroke="var(--red)" stroke-width="6" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/></svg><b id="speed">0</b><em>km/h</em><output>0.00 s</output></div></div>
-</section>
-<section id="duel"><div class="compareHead"><h2>سباق العُشر</h2><p>عُشر ثانية يفصل بينهما. حرّك المؤشّر لتقارن زمن الوصول إلى ١٠٠ كم/ساعة.</p></div><div class="race"><div class="lane"><img src="l14.webp" alt="لايكان"><span>LYKAN</span><b>2.90</b></div><div class="lane"><img src="f5.webp" alt="فينير"><span>FENYR</span><b>2.80</b></div></div><div class="transport"><button class="go" id="duelGo">شغّل المقارنة</button><input type="range" id="raceTime" aria-label="زمن السباق بالثواني" min="0" max="2.9" step=".01" value="0" dir="ltr"><strong dir="ltr">0.00 s</strong></div><small>تمثّل المسارات الزمن المنقضي لكل طراز حتى يصل إلى ١٠٠ كم/ساعة.</small></section><div class="track" aria-hidden="true"><div>W MOTORS &nbsp; / &nbsp; دبي &nbsp; / &nbsp; HYPERCARS &nbsp; / &nbsp; دبليو موتورز &nbsp; / &nbsp; W MOTORS &nbsp; / &nbsp; دبي &nbsp; / &nbsp; HYPERCARS</div></div>
-<section id="design"><div class="head"><h2>خطوط منحوتة</h2><p id="detail"></p></div><div id="panels"></div></section>
-<section id="vs"><h2>وجهاً لوجه</h2><p>اسحب الفاصل لتقارن بين السيارتين.</p><div class="split" dir="ltr"><img class="full" loading="lazy" src="f5.webp" alt="فينير"><img class="full" loading="lazy" src="l3.webp" alt="لايكان"><b>LYKAN</b><b>FENYR</b><div class="bar"><span>〈 〉</span></div><input type="range" min="1" max="99" value="50" aria-label="فاصل مقارنة الطرازين"></div>
-<div class="spec"><div><b>LYKAN</b><span>المواصفات</span><b>FENYR</b></div><div>780<span>القوة بالحصان</span>800</div><div>960<span>العزم بنيوتن متر</span>980</div><div>2.9<span>إلى 100 كم/س بالثواني</span>2.8</div><div>395<span>السرعة القصوى كم/س</span>400</div><div><a href="https://www.wmotors.ae/wp-content/uploads/2025/04/lykan_hypersport_specifications.pdf">ملف لايكان</a><span>PDF</span><a href="https://www.wmotors.ae/wp-content/uploads/2025/01/fenyr_supersport_specification.pdf">ملف فينير</a></div></div></section>
-<section id="end"><img class="full" loading="lazy" src="f6.webp" alt="فينير من الأعلى"><div><h2>من دبي<br>إلى الطريق.</h2><a class="go" href="https://www.wmotors.ae/contact-us/">تواصل مع دبليو موتورز</a></div></section></main>
-<footer><a href="#start"><img src="w.png" width="48" alt="البداية"></a><small>تصوّر مستقل غير رسمي</small><a href="https://www.wmotors.ae/">الموقع الرسمي</a></footer></body></html>
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#070809">
+  <meta name="description" content="اكتشف لايكان هايبر سبورت وفينير سوبر سبورت وجرّب مقارنة بصرية بينهما.">
+  <meta property="og:title" content="دبليو موتورز | لايكان وفينير">
+  <meta property="og:description" content="اكتشف لايكان هايبر سبورت وفينير سوبر سبورت وجرّب مقارنة بصرية بينهما.">
+  <title>دبليو موتورز | لايكان وفينير</title>
+  <link rel="preload" href="hero-lykan.jpg" as="image">
+  <link rel="preload" href="hero-fenyr.jpg" as="image">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./experience.css">
+  <script src="./gsap.min.js" defer></script>
+  <script src="./app.js" defer></script>
+  <script src="./experience.js" defer></script>
+</head>
+<body>
+  <div id="scrollBar" aria-hidden="true"></div>
+
+  <nav id="topNav" aria-label="التنقل الرئيسي">
+    <a class="brand" href="#start" aria-label="دبليو موتورز - البداية">
+      <img src="w.png" width="44" alt="دبليو موتورز">
+      <span>W MOTORS</span>
+    </a>
+    <div class="nav-links">
+      <a href="#test" data-section="test">التسارع</a>
+      <a href="#design" data-section="design">التصميم</a>
+      <a href="#duel" data-section="duel">المقارنة</a>
+      <a href="#gallery" data-section="gallery">الصور</a>
+    </div>
+    <button type="button" class="contact" data-open-inquiry>تواصل مع المصنع</button>
+  </nav>
+
+  <aside id="rail" aria-label="التنقل السريع بين الأقسام">
+    <a href="#start" data-section="start" class="active" aria-label="العرض"><span>العرض</span></a>
+    <a href="#test" data-section="test" aria-label="التسارع"><span>التسارع</span></a>
+    <a href="#duel" data-section="duel" aria-label="المقارنة"><span>المقارنة</span></a>
+    <a href="#design" data-section="design" aria-label="التصميم"><span>التصميم</span></a>
+    <a href="#gallery" data-section="gallery" aria-label="الصور"><span>الصور</span></a>
+    <a href="#vs" data-section="vs" aria-label="المواصفات"><span>المواصفات</span></a>
+  </aside>
+
+  <main>
+    <div class="hero-track" id="start">
+      <section class="hero" aria-label="استعراض السيارات">
+        <div class="hero-top-rule" aria-hidden="true"></div>
+        <div class="stage">
+          <img id="heroBgLykan" class="hero-bg active" fetchpriority="high" src="hero-lykan.jpg" alt="لايكان هايبر سبورت في دبي">
+          <img id="heroBgFenyr" class="hero-bg" src="hero-fenyr.jpg" alt="فينير سوبر سبورت في دبي">
+          <div class="hero-vignette" aria-hidden="true"></div>
+          <div class="speedlines" aria-hidden="true"></div>
+        </div>
+
+        <div class="display">
+          <div class="title-wrap">
+            <div class="title-laser" aria-hidden="true"></div>
+            <h1 lang="en">LYKAN</h1>
+          </div>
+          <div class="subtitle-row">
+            <i aria-hidden="true"></i>
+            <p>لايكان هايبر سبورت</p>
+            <i aria-hidden="true"></i>
+          </div>
+        </div>
+
+        <div id="hotspots"></div>
+
+        <div class="hero-bottom">
+          <div class="info-stats" aria-label="مواصفات الطراز">
+            <div class="stat-item">
+              <div class="stat-val">
+                <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                <b data-fig="0">780</b>
+              </div>
+              <span>حصان</span>
+            </div>
+            <div class="stat-sep" aria-hidden="true"></div>
+            <div class="stat-item">
+              <div class="stat-val">
+                <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/><path d="M7 17h10"/></svg>
+                <b data-fig="1">960</b>
+              </div>
+              <span>نيوتن متر</span>
+            </div>
+            <div class="stat-sep" aria-hidden="true"></div>
+            <div class="stat-item">
+              <div class="stat-val">
+                <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 14 16 9"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg>
+                <b data-fig="2">395</b>
+              </div>
+              <span>كم/ساعة</span>
+            </div>
+          </div>
+
+          <div class="hero-dock">
+            <div class="choose" dir="ltr">
+              <button type="button" aria-pressed="true" data-car="0">
+                <img src="hero-lykan.jpg" alt="">
+                <span>Lykan</span>
+              </button>
+              <button type="button" aria-pressed="false" data-car="1">
+                <img src="hero-fenyr.jpg" alt="">
+                <span>Fenyr</span>
+              </button>
+            </div>
+            <div class="scroll-cue" aria-hidden="true">
+              <div class="cue-track"><div class="cue-fill" id="heroProgress"></div></div>
+              <span class="cue-label" id="cueLabel">مرّر للتبديل إلى فينير</span>
+            </div>
+          </div>
+
+          <a class="hero-cta" href="#test">
+            <span>جرّب التسارع</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <section id="test">
+      <video id="ontrack" class="full" playsinline muted preload="metadata" poster="l5.webp"></video>
+      <img class="full road" loading="lazy" src="l5.webp" alt="">
+      <div class="shade full"></div>
+      <div class="testgrid">
+        <div class="lead">
+          <div class="section-switch" dir="ltr" role="group" aria-label="اختر السيارة للتسارع">
+            <button type="button" data-car="0" aria-pressed="true">Lykan • 2.9s</button>
+            <button type="button" data-car="1" aria-pressed="false">Fenyr • 2.8s</button>
+          </div>
+          <h2>من الصفر<br>إلى المئة.</h2>
+          <p id="accel"></p>
+          <div class="test-actions">
+            <button type="button" class="go" id="run">ابدأ التجربة</button>
+            <span class="auto-note" id="testStatus">يعمل تلقائياً عند الوصول</span>
+          </div>
+          <div class="telemetry-strip">
+            <div><span id="gearOut">N</span><small>التعشيق</small></div>
+            <div><span id="gOut">0.00 g</span><small>قوة التسارع</small></div>
+            <div><span id="factoryOut">2.90 s</span><small>زمن المصنع</small></div>
+          </div>
+          <small class="note">محاكاة بصرية مبنيّة على زمن المصنع الرسمي</small>
+        </div>
+        <div class="gauge" dir="ltr">
+          <svg viewBox="0 0 240 240" fill="none" stroke-width="2">
+            <circle cx="120" cy="120" r="111" pathLength="120" stroke="#ffffff66" stroke-dasharray=".4 1.6"/>
+            <path d="M42 190 A105 105 0 1 1 198 190" stroke="#ffffff33" pathLength="100"/>
+            <path id="line" d="M42 190 A105 105 0 1 1 198 190" stroke="var(--accent)" stroke-width="6" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/>
+          </svg>
+          <b id="speed">0</b>
+          <em>km/h</em>
+          <output>0.00 s</output>
+        </div>
+      </div>
+    </section>
+
+    <section id="duel">
+      <div class="compareHead">
+        <span class="kicker">مقارنة التسارع المباشرة</span>
+        <h2>سباق العُشر</h2>
+        <p>عُشر ثانية يفصل بينهما. ينطلق السباق تلقائياً عند الوصول، ويمكنك إيقافه أو تحريك المؤشّر لتقارن كل جزء من الثانية.</p>
+      </div>
+      <div class="race" id="raceTrack">
+        <div class="lane" data-lane="0">
+          <div class="lane-meta"><span>LYKAN</span><em class="lane-spd">0 كم/س</em></div>
+          <img src="l14.webp" alt="لايكان">
+          <b>2.90 s</b>
+          <div class="finish-pulse" aria-hidden="true"></div>
+        </div>
+        <div class="lane" data-lane="1">
+          <div class="lane-meta"><span>FENYR</span><em class="lane-spd">0 كم/س</em></div>
+          <img src="f5.webp" alt="فينير">
+          <b>2.80 s</b>
+          <div class="finish-pulse" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="duel-status" id="duelStatus" aria-live="polite">ينطلق تلقائياً عند الوصول إلى القسم</div>
+      <div class="transport">
+        <button type="button" class="go" id="duelGo">شغّل المقارنة</button>
+        <input type="range" id="raceTime" aria-label="زمن السباق بالثواني" min="0" max="2.9" step=".01" value="0" dir="ltr">
+        <strong dir="ltr">0.00 s</strong>
+      </div>
+      <div class="gap-cards">
+        <div><strong>0.10 s</strong><span>فارق الوصول إلى ١٠٠ كم/س لصالح فينير</span></div>
+        <div><strong>+20 hp</strong><span>قوة إضافية في محرك فينير سوبر سبورت</span></div>
+        <div><strong>+5 km/h</strong><span>أعلى سرعة قصوى لفينير (400 كم/س)</span></div>
+      </div>
+    </section>
+
+    <div class="track" aria-hidden="true">
+      <div>W MOTORS &nbsp; / &nbsp; دبي &nbsp; / &nbsp; HYPERCARS &nbsp; / &nbsp; دبليو موتورز &nbsp; / &nbsp; W MOTORS &nbsp; / &nbsp; دبي &nbsp; / &nbsp; HYPERCARS &nbsp; / &nbsp; دبليو موتورز</div>
+    </div>
+
+    <section id="design">
+      <div class="head">
+        <div>
+          <span class="kicker">التفاصيل والهندسة</span>
+          <h2>خطوط منحوتة</h2>
+        </div>
+        <div class="head-side">
+          <div class="section-switch dark" dir="ltr" role="group" aria-label="اختر الطراز لعرض التصميم">
+            <button type="button" data-car="0" aria-pressed="true">Lykan</button>
+            <button type="button" data-car="1" aria-pressed="false">Fenyr</button>
+          </div>
+          <p id="detail"></p>
+        </div>
+      </div>
+      <div class="highlights" id="highlights"></div>
+      <div id="gallery">
+        <div id="panels"></div>
+        <p class="gallery-hint">حرّك المؤشّر للتوسيع أو اضغط على الصورة لعرض التفاصيل بالحجم الكامل.</p>
+      </div>
+    </section>
+
+    <section id="vs">
+      <span class="kicker">مواجهة مباشرة</span>
+      <h2>وجهاً لوجه</h2>
+      <p>اسحب الفاصل أو استخدم الأزرار السريعة لتقارن بين السيارتين.</p>
+      <div class="split" dir="ltr" id="splitView">
+        <img class="full" loading="lazy" src="hero-fenyr.jpg" alt="فينير">
+        <img class="full" loading="lazy" src="hero-lykan.jpg" alt="لايكان">
+        <b>LYKAN</b>
+        <b>FENYR</b>
+        <div class="bar"><span>〈 〉</span></div>
+        <input type="range" min="1" max="99" value="50" aria-label="فاصل مقارنة الطرازين">
+      </div>
+      <div class="split-presets">
+        <button type="button" data-split="92">عرض لايكان</button>
+        <button type="button" data-split="50" class="active">مقارنة متوازنة</button>
+        <button type="button" data-split="8">عرض فينير</button>
+      </div>
+
+      <div class="spec">
+        <div class="spec-head"><b>LYKAN</b><span>المواصفات الفنية</span><b>FENYR</b></div>
+        <div class="spec-row">
+          <strong>780</strong>
+          <span>القوة بالحصان<i class="vs-bar"><em style="--l:49%"></em></i></span>
+          <strong>800</strong>
+        </div>
+        <div class="spec-row">
+          <strong>960</strong>
+          <span>العزم بنيوتن متر<i class="vs-bar"><em style="--l:49.4%"></em></i></span>
+          <strong>980</strong>
+        </div>
+        <div class="spec-row">
+          <strong>2.9 s</strong>
+          <span>من 0 إلى 100 كم/س<i class="vs-bar"><em style="--l:48%"></em></i></span>
+          <strong>2.8 s</strong>
+        </div>
+        <div class="spec-row">
+          <strong>395</strong>
+          <span>السرعة القصوى كم/س<i class="vs-bar"><em style="--l:49.3%"></em></i></span>
+          <strong>400</strong>
+        </div>
+        <div class="spec-row text">
+          <small>3.7L Twin-Turbo Flat-6</small>
+          <span>المحرّك</span>
+          <small>3.8L Twin-Turbo Flat-6</small>
+        </div>
+        <div class="spec-row text">
+          <small>ألياف الكربون يدوياً</small>
+          <span>الهيكل</span>
+          <small>ألياف الكربون والغرافين</small>
+        </div>
+        <div class="spec-row text">
+          <small>7 سرعات مزدوج القابض</small>
+          <span>ناقل الحركة</span>
+          <small>7 سرعات PDK</small>
+        </div>
+        <div class="spec-row text">
+          <small>7 سيارات فقط</small>
+          <span>الندرة والإنتاج</span>
+          <small>إصدار محدود</small>
+        </div>
+        <div class="spec-links">
+          <a href="https://www.wmotors.ae/wp-content/uploads/2025/04/lykan_hypersport_specifications.pdf" target="_blank" rel="noopener noreferrer">ملف مواصفات لايكان (PDF)</a>
+          <span>الوثائق</span>
+          <a href="https://www.wmotors.ae/wp-content/uploads/2025/01/fenyr_supersport_specification.pdf" target="_blank" rel="noopener noreferrer">ملف مواصفات فينير (PDF)</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="end">
+      <img class="full" loading="lazy" src="f6.webp" alt="فينير من الأعلى">
+      <div class="end-shade full"></div>
+      <div class="end-content">
+        <span class="kicker">دبليو موتورز • دبي</span>
+        <h2>من دبي<br>إلى الطريق.</h2>
+        <p>احجز معاينة خاصة أو اطلب المواصفات الكاملة لطرازي لايكان هايبر سبورت وفينير سوبر سبورت.</p>
+        <div class="end-actions">
+          <button type="button" class="hero-cta" data-open-inquiry>احجز معاينة / تواصل</button>
+          <a class="go ghost" href="https://www.wmotors.ae/contact-us/" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">
+      <a href="#start"><img src="w.png" width="44" alt="البداية"></a>
+      <small>تصوّر تفاعلي مستقل غير رسمي</small>
+    </div>
+    <div class="footer-links">
+      <a href="#start">العرض</a>
+      <a href="#test">التسارع</a>
+      <a href="#duel">المقارنة</a>
+      <a href="#design">التصميم</a>
+      <a href="#gallery">الصور</a>
+      <a href="https://www.wmotors.ae/" target="_blank" rel="noopener noreferrer">wmotors.ae</a>
+    </div>
+    <a class="to-top" href="#start" aria-label="العودة للأعلى">↑ الأعلى</a>
+  </footer>
+
+  <dialog id="zoom" aria-labelledby="featureName">
+    <button type="button" id="dismiss" aria-label="إغلاق">×</button>
+    <div class="zoom-media">
+      <img src="l9.webp" alt="">
+      <button type="button" class="zoom-nav prev" id="zoomPrev" aria-label="الصورة السابقة">‹</button>
+      <button type="button" class="zoom-nav next" id="zoomNext" aria-label="الصورة التالية">›</button>
+    </div>
+    <div class="zoom-body">
+      <div class="zoom-head">
+        <h3 id="featureName"></h3>
+        <span id="zoomCount" dir="ltr">1 / 6</span>
+      </div>
+      <p id="featureDesc"></p>
+    </div>
+  </dialog>
+
+  <dialog id="inquiry" aria-labelledby="inquiryTitle">
+    <button type="button" class="modal-close" id="inquiryClose" aria-label="إغلاق">×</button>
+    <div class="inquiry-wrap">
+      <span class="kicker">طلب تواصل تجريبي</span>
+      <h3 id="inquiryTitle">تواصل مع دبليو موتورز</h3>
+      <p class="inquiry-sub">اختر الطراز المفضّل واملأ بياناتك لعرض تأكيد تجريبي فوري، أو انتقل مباشرة لصفحة التواصل الرسمية.</p>
+      <form id="inquiryForm">
+        <div class="field-group">
+          <label>الطراز المطلوب</label>
+          <div class="model-pick" dir="ltr">
+            <button type="button" data-pick="Lykan HyperSport" aria-pressed="true">Lykan</button>
+            <button type="button" data-pick="Fenyr SuperSport" aria-pressed="false">Fenyr</button>
+            <button type="button" data-pick="كلا الطرازين" aria-pressed="false">Both</button>
+          </div>
+          <input type="hidden" name="model" id="inquiryModel" value="Lykan HyperSport">
+        </div>
+        <div class="field-row">
+          <label>الاسم الكامل
+            <input type="text" name="name" required placeholder="مثال: أحمد علي">
+          </label>
+          <label>البريد الإلكتروني
+            <input type="email" name="email" required dir="ltr" placeholder="name@example.com">
+          </label>
+        </div>
+        <label>المدينة / الدولة
+          <input type="text" name="city" placeholder="دبي، الإمارات">
+        </label>
+        <label>رسالتك
+          <textarea name="message" rows="3" placeholder="أرغب في الاستفسار عن المواصفات أو موعد المعاينة..."></textarea>
+        </label>
+        <div class="inquiry-actions">
+          <button type="submit" class="hero-cta">إرسال الطلب التجريبي</button>
+          <a class="official-link" href="https://www.wmotors.ae/contact-us/" target="_blank" rel="noopener noreferrer">صفحة التواصل الرسمية ↗</a>
+        </div>
+      </form>
+      <div id="inquiryDone" hidden>
+        <div class="done-check" aria-hidden="true">✓</div>
+        <h4>تم تجهيز طلبك التجريبي بنجاح</h4>
+        <p id="inquirySummary"></p>
+        <small>هذا نموذج معاينة مستقل ولا يُرسِل بيانات لخوادم خارجية. للتواصل الفعلي استخدم الرابط الرسمي أدناه.</small>
+        <div class="inquiry-actions">
+          <a class="hero-cta" href="https://www.wmotors.ae/contact-us/" target="_blank" rel="noopener noreferrer">المتابعة إلى wmotors.ae</a>
+          <button type="button" class="go ghost" id="inquiryReset">إرسال طلب آخر</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
